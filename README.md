@@ -1,0 +1,1 @@
+# entra-lifecycle-automation
