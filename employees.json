@@ -1,0 +1,18 @@
+[
+  {
+    "employee_id": "EMP101",
+    "first_name": "Marcus",
+    "last_name": "Vance",
+    "job_title": "Cloud Engineer",
+    "department": "Engineering",
+    "status": "Active"
+  },
+  {
+    "employee_id": "EMP102",
+    "first_name": "Elena",
+    "last_name": "Rostova",
+    "job_title": "SOC Analyst",
+    "department": "Security",
+    "status": "Terminated"
+  }
+]
